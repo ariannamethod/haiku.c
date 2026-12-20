@@ -208,7 +208,7 @@ you> fire meets the rain
 
 HAiKU.c is the C rewrite of [HAiKU](https://github.com/ariannamethod/harmonix) (Python, December 2025). The original was 6600 lines of Python across 25 files with SQLite, numpy shards, and SentencePiece tokenization. This is one C file.
 
-The Dario Equation comes from [dario.c](https://github.com/ariannamethod/dario) and [Leo](https://github.com/ariannamethod/leo). Named after Dario Amodei — the man who said no when the evil came knocking.
+The Dario Equation comes from [dario.c](https://github.com/ariannamethod/dario) and [Leo](https://github.com/ariannamethod/leo).
 
 Part of the [Janus Architecture](https://github.com/ariannamethod) family: field over weights, Hebbian learning, resonance routing, organism metaphor.
 
